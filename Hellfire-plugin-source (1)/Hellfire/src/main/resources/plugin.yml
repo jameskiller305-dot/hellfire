@@ -1,0 +1,14 @@
+name: Hellfire
+version: 1.0.0
+main: dev.hellfire.HellfirePlugin
+api-version: '1.21'
+description: Hellfire, a legendary crossbow of explosions, fire and destruction.
+commands:
+  hellfire:
+    description: Give yourself or another player the Hellfire crossbow.
+    usage: /hellfire give [player]
+    permission: hellfire.give
+permissions:
+  hellfire.give:
+    description: Allows giving the Hellfire crossbow.
+    default: op

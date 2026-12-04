@@ -1,0 +1,23 @@
+passives:
+  # Flame I: how long enemies hit by Hellfire arrows burn (seconds)
+  flame-seconds: 5
+
+ability:
+  # Hellbound Payload
+  cooldown-seconds: 20
+  # If true, the ability only fires on sneak + right-click.
+  # If false, a plain right-click fires it whenever it is off cooldown
+  # (during cooldown, right-click works as a normal crossbow).
+  require-sneak: false
+  # Blocks travelled per tick (1.8 = 36 blocks/second)
+  projectile-speed: 1.8
+  # Max distance before the minecart detonates in mid-air
+  max-range: 80
+  # Vanilla TNT is 4.0, a charged creeper is 6.0
+  explosion-power: 4.0
+  explosion-break-blocks: false
+  explosion-set-fire-to-blocks: false
+  # Enemies in the blast are set on fire for this long (seconds)
+  ignite-seconds: 4
+  # Extra knockback added on top of vanilla explosion knockback
+  knockback-strength: 1.6
