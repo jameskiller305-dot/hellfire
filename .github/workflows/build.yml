@@ -15,8 +15,8 @@ jobs:
           java-version: '21'
           cache: maven
       - name: Build
-        run: mvn -B package
+        run: mvn -B package -f "$(find . -name pom.xml | head -1)"
       - uses: actions/upload-artifact@v4
         with:
           name: Hellfire-jar
-          path: target/Hellfire-1.0.0.jar
+          path: '**/target/Hellfire-1.0.0.jar'
